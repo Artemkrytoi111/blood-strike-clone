@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d5fe46cdc8a468ab27bb5c42026075c, type: 3}
+  m_Name: Kar98k
+  m_EditorClassIdentifier: 
+  displayName: Kar98k
+  weaponClass: 3
+  balanceNotes: "PROPOSED defaults — not canonical, awaiting user approval."
+  damageChest: 85
+  headMultiplier: 2
+  limbMultiplier: 0.7
+  fireRateRpm: 40
+  magazineSize: 5
+  reloadSeconds: 3.2
+  automatic: 0
+  recoilVertical: 3.5
+  recoilHorizontal: 0.8
+  spreadHip: 4
+  spreadAds: 0.05
+  adsTimeSeconds: 0.35
+  moveSpeedMultiplier: 0.95
+  falloffStart: 30
+  falloffEnd: 100
+  falloffMultiplier: 0.8
